@@ -1,0 +1,118 @@
+.page-footer {
+  padding: 100px 0;
+  background-color: var(--color-navy-blue);
+}
+
+.footer-container {
+  display: flex;
+}
+
+.footer-content {
+  margin-right: 120px;
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--color-cloud);
+}
+
+.footer-text {
+  width: 264px;
+  color: var(--color-cloud);
+}
+
+.footer-socials-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+.footer-socials-list {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-social-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-iris);
+  transition: background-color var(--timing);
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+  background-color: var(--color-green);
+}
+
+.footer-social-icon {
+  fill: var(--color-cloud);
+}
+
+.footer-subscribe {
+  margin-left: auto;
+}
+
+.footer-subscribe-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 24px;
+}
+
+.subscribe-input {
+  width: 264px;
+  height: 40px;
+  padding: 8px 16px;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  background-color: transparent;
+  border: 1px solid var(--color-white);
+  border-radius: 4px;
+  outline: none;
+  transition: border-color var(--timing);
+}
+
+.subscribe-input::placeholder {
+  color: var(--color-white);
+}
+
+.subscribe-input:focus {
+  border-color: var(--color-green);
+}
+
+.subscribe-btn {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 165px;
+  padding: 8px 24px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  background-color: var(--color-iris);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color var(--timing);
+}
+
+.subscribe-btn:hover,
+.subscribe-btn:focus {
+  background-color: var(--color-green);
+}
+
+.subscribe-icon {
+  fill: var(--color-white);
+}

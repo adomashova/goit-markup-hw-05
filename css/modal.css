@@ -1,0 +1,225 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-navy-blue-modal);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--timing),
+    visibility var(--timing);
+}
+
+.backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 408px;
+  padding: 72px 24px 24px;
+  border-radius: 4px;
+  background-color: var(--color-dairy);
+  box-shadow:
+    0 1px 1px 0 rgba(0, 0, 0, 0.14),
+    0 1px 3px 0 rgba(0, 0, 0, 0.12),
+    0 2px 1px 0 rgba(0, 0, 0, 0.2);
+  transform: translate(-50%, -50%);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid var(--color-navy-blue-modal);
+  border-radius: 50%;
+  background-color: var(--color-cornflower);
+  cursor: pointer;
+  transition:
+    background-color var(--timing),
+    border-color var(--timing);
+}
+
+.modal-close-icon {
+  fill: var(--color-navy-blue);
+  transition: fill var(--timing);
+}
+
+.modal-close-btn:hover,
+.modal-close-btn:focus {
+  background-color: var(--color-iris);
+  border-color: var(--color-iris);
+}
+
+.modal-close-btn:hover .modal-close-icon,
+.modal-close-btn:focus .modal-close-icon {
+  fill: var(--color-white);
+}
+
+.modal-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  text-align: center;
+  color: var(--color-navy-blue);
+}
+
+.modal-fields {
+  margin-bottom: 16px;
+}
+
+.modal-field:not(:last-child) {
+  margin-bottom: 8px;
+}
+
+.modal-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--color-light-slate);
+}
+
+.modal-input-wrap {
+  position: relative;
+}
+
+.modal-input {
+  width: 100%;
+  height: 40px;
+  padding: 8px 38px;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--color-navy-blue);
+  background-color: transparent;
+  border: 1px solid var(--color-navy-blue-modal);
+  border-radius: 4px;
+  outline: none;
+  transition: border-color var(--timing);
+}
+
+.modal-input-icon {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  fill: var(--color-navy-blue);
+  transform: translateY(-50%);
+  transition: fill var(--timing);
+}
+
+.modal-input:focus {
+  border-color: var(--color-iris);
+}
+
+.modal-input:focus + .modal-input-icon {
+  fill: var(--color-iris);
+}
+
+.modal-textarea {
+  display: block;
+  width: 100%;
+  height: 120px;
+  padding: 8px 16px;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--color-navy-blue);
+  background-color: transparent;
+  border: 1px solid var(--color-navy-blue-modal);
+  border-radius: 4px;
+  outline: none;
+  resize: none;
+  transition: border-color var(--timing);
+}
+
+.modal-textarea::placeholder {
+  color: var(--color-navy-blue-modal);
+}
+
+.modal-textarea:focus {
+  border-color: var(--color-iris);
+}
+
+.modal-checkbox-wrap {
+  margin-bottom: 24px;
+}
+
+.modal-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: var(--color-light-slate);
+  cursor: pointer;
+}
+
+.modal-checkbox-custom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--color-navy-blue-modal);
+  border-radius: 2px;
+  transition:
+    background-color var(--timing),
+    border-color var(--timing);
+}
+
+.modal-checkbox-icon {
+  fill: var(--color-cloud);
+  opacity: 0;
+  transition: opacity var(--timing);
+}
+
+.modal-checkbox:checked + .modal-checkbox-label .modal-checkbox-custom {
+  background-color: var(--color-iris);
+  border-color: var(--color-iris);
+}
+
+.modal-checkbox:checked + .modal-checkbox-label .modal-checkbox-icon {
+  opacity: 1;
+}
+
+.modal-privacy-link {
+  color: var(--color-iris);
+}
+
+.modal-submit-btn {
+  display: block;
+  min-width: 169px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  background-color: var(--color-iris);
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: background-color var(--timing);
+}
+
+.modal-submit-btn:hover,
+.modal-submit-btn:focus {
+  background-color: var(--color-ocean);
+}
